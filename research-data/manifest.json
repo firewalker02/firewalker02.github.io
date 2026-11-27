@@ -1,0 +1,146 @@
+{
+  "d1": {
+    "title": "Datathon 1 — Food insecurity",
+    "original_filename": "Datathon Group 1(2).twbx",
+    "workbook_size_bytes": 2618020,
+    "embedded_data": [
+      {
+        "path": "Data/Datathon_1/13100834.csv",
+        "uncompressed_bytes": 5502443
+      },
+      {
+        "path": "Data/dathaton1/13100834.csv",
+        "uncompressed_bytes": 5502443
+      },
+      {
+        "path": "Data/13100834-eng/13100834.csv",
+        "uncompressed_bytes": 5502443
+      },
+      {
+        "path": "Data/13100834-eng/Path.csv",
+        "uncompressed_bytes": 15
+      },
+      {
+        "path": "Data/13100834-eng/Position.csv",
+        "uncompressed_bytes": 19
+      },
+      {
+        "path": "Data/Dataset/13100834.csv",
+        "uncompressed_bytes": 5502443
+      },
+      {
+        "path": "Data/Dataset 1/13100834.csv",
+        "uncompressed_bytes": 5502443
+      }
+    ],
+    "sources": [
+      [
+        "Statistics Canada — Table 13-10-0834-01",
+        "https://www150.statcan.gc.ca/n1/en/catalogue/1310083401"
+      ]
+    ],
+    "site_workbook": "datathon-1-food-insecurity.twbx",
+    "data_zip": "d1-datasets.zip"
+  },
+  "d3": {
+    "title": "Datathon 3 — Research priorities",
+    "original_filename": "Datathon_Dashboard_Final_V.twbx",
+    "workbook_size_bytes": 377251730,
+    "embedded_data": [
+      {
+        "path": "Data/data/NIH_LDA_FINAL_CLEANED.csv",
+        "uncompressed_bytes": 1308557698
+      },
+      {
+        "path": "Data/05_CIHR_Funding_History/CIHR_LDA_FINAL_CLEANED.csv",
+        "uncompressed_bytes": 97691262
+      },
+      {
+        "path": "Data/Downloads/CIHR_all_years_classified_PROVISIONAL.csv",
+        "uncompressed_bytes": 265333565
+      }
+    ],
+    "sources": [
+      [
+        "NIH ExPORTER",
+        "https://reporter.nih.gov/exporter"
+      ],
+      [
+        "CIHR funding decisions",
+        "https://cihr-irsc.gc.ca/e/38021.html"
+      ]
+    ],
+    "release_asset": "Datathon_Dashboard_Final_V.twbx",
+    "release_tag": "research-data-v1"
+  },
+  "d5": {
+    "title": "Datathon 5 — Canada–US Research Atlas",
+    "original_filename": "NIH_CIHR_Datathon5_Final.twbx",
+    "workbook_size_bytes": 875749,
+    "embedded_data": [
+      {
+        "path": "Data/UpSet/CIHR_NIH_UpSet_Tableau_Data.csv",
+        "uncompressed_bytes": 47814
+      },
+      {
+        "path": "Data/Jaccard/CIHR_NIH_Jaccard_Similarity.csv",
+        "uncompressed_bytes": 19955
+      }
+    ],
+    "sources": [
+      [
+        "NIH ExPORTER",
+        "https://reporter.nih.gov/exporter"
+      ],
+      [
+        "CIHR funding decisions",
+        "https://cihr-irsc.gc.ca/e/38021.html"
+      ]
+    ],
+    "site_workbook": "datathon-5-research-atlas.twbx",
+    "data_zip": "d5-datasets.zip"
+  },
+  "d6": {
+    "title": "Datathon 6 — Healthcare access and migration",
+    "original_filename": "Datathon6_FinalStoryboard_Updated2.twbx",
+    "workbook_size_bytes": 5740343,
+    "embedded_data": [
+      {
+        "path": "Data/Datathon #Last-HAD5014/02-Unmet-care.csv",
+        "uncompressed_bytes": 68508
+      },
+      {
+        "path": "Data/data/Bivariate_legend.csv",
+        "uncompressed_bytes": 398
+      },
+      {
+        "path": "Data/Datathon #Last-HAD5014 1/02-Unmet-care.csv",
+        "uncompressed_bytes": 68508
+      },
+      {
+        "path": "Data/Migration/04-Migration-links.csv",
+        "uncompressed_bytes": 31729
+      },
+      {
+        "path": "Data/Datathon #Last-HAD5014 2/07-Migration-summary.csv",
+        "uncompressed_bytes": 1727
+      },
+      {
+        "path": "Data/1ra61zz1ltonao13kliq1151v9om/Clipboard_20261124T073932.txt",
+        "uncompressed_bytes": 394
+      }
+    ],
+    "sources": [
+      [
+        "Statistics Canada — Unmet health care needs (13-10-0836-01)",
+        "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310083601"
+      ],
+      [
+        "Statistics Canada — Migration (17-10-0022-01)",
+        "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710002201"
+      ]
+    ],
+    "site_workbook": "datathon-6-healthcare-migration.twbx",
+    "data_zip": "d6-datasets.zip"
+  }
+}
