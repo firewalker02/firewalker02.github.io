@@ -1,2 +1,13 @@
-# firewalker02.github.io
-Personal website
+# Portfolio v6 — release candidate
+
+## Deployment
+Create a new public repository named `firewalker02.github.io`, initialize with README, upload the contents of this folder (not the enclosing folder), and enable Settings → Pages → Deploy from a branch → main → / (root). The site does not require PHP. Do not delete the existing repository until the new site and assets are independently verified. The owner requested inclusion of the supplied public-source datasets and workbooks. Confirm group-work publication rights, and verify that no non-public derived review notes are included before public upload. No other raw thesis, surveillance, or Reddit records are included.
+
+## Contact form
+Native HTTPS POST to FormSubmit with built-in reCAPTCHA, honeypot, email reply-to field, autoresponse and thank-you redirect. The first real submission triggers a verification email to the recipient; activate that email and then send another test. Verify both receipt at the university address and acknowledgement at the visitor address. The standalone preview intentionally blocks delivery. No API secret is required. FormSubmit is a third-party service, and its documentation says submissions are retained for 30 days. Do not solicit sensitive information. See https://formsubmit.co/documentation and https://formsubmit.co/help. The actual service and inbox receipt have not been tested. A university spam filter may block the activation or acknowledgement.
+
+## Link and image checks
+Internal pages and assets are relative and included. CV and award links are supplied by the owner; test in a signed-out window and redact third-party contact details before public sharing. The NSERC database is a search link, not an independently verified individual record. Original software imagery includes reduced-resolution previews; to obtain exact originals, download the original GitHub repository ZIP and run `python vendor_legacy_assets.py --zip path/to/ursanne-portfolio-main.zip` followed by `python vendor_legacy_assets.py --check`. Do not delete the original until this passes. Social links and old introduction video remain unverified for anonymous access. Tableau pages use selected figures, not live hosted Tableau workbooks.
+
+## Research data downloads
+Three original TWBX files and deduplicated CSV ZIPs are included under `research-data/`. Datathon 3 has a 377 MB original TWBX with three embedded CSVs; it exceeds GitHub’s normal 100 MiB limit. Keep the original as a separate GitHub Release asset named `Datathon_Dashboard_Final_V.twbx` under tag `research-data-v1`. It contains a PROVISIONAL classified CIHR file with investigator names and a ReviewNotes column, so review that file and obtain group-work permission before publishing it. Once the release exists, enable the direct link using the provided script `enable_large_download.py`. Do not add the large TWBX to the Git working tree. No Tableau Public account is needed to download these materials.
